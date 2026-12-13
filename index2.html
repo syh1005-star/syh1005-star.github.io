@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>과일 찾기 - Fruiti</title>
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+        <!-- 헤더 -->
+        <header>
+            <input type="checkbox" id="navtoggle" class="nav-toggle" hidden />
+            <a href="index.html" class="logo">Fruiti</a>
+            <label for="navtoggle" class="ham">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="side-nav">
+                <ul>
+                    <li><a href="index.html">홈</a></li>
+                    <li><a href="index2.html">과일 찾기</a></li>
+                    <li><a href="index3.html">나만의 음료 만들기</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- 과일 탐색 -->
+        <section class="fruit-explore">
+            <input type="radio" name="cat" id="cat-all" checked hidden />
+            <input type="radio" name="cat" id="cat-season" hidden />
+            <input type="radio" name="cat" id="cat-kr" hidden />
+            <input type="radio" name="cat" id="cat-imp" hidden />
+
+            <div class="explore-header">
+                <div>
+                    <h1>과일 탐색</h1>
+                    <p class="sub">카드를 누르면 당도와 영양 정보가 보여요.</p>
+                </div>
+                <div class="filter-btns">
+                    <label for="cat-all">전체</label>
+                    <label for="cat-season">제철</label>
+                    <label for="cat-kr">국산</label>
+                    <label for="cat-imp">수입</label>
+                </div>
+            </div>
+
+            <div class="fruit-grid">
+                <article class="card season kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges">
+                            <span class="season">제철</span>
+                            <span>국산</span>
+                        </div>
+                        <img src="So/stra.png" alt="딸기" />
+                        <div class="card-txt">
+                            <h3>딸기</h3>
+                            <p>
+                                <strong>12,000원</strong>
+                                / 500g
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>딸기</h3>
+                            <div class="badges">
+                                <span class="season">제철</span>
+                                <span>국산</span>
+                            </div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>12 Brix</dd>
+                            <dd class="brix" style="--w: 60%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>32 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">비타민 C · 엽산 · 칼륨</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card season kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges">
+                            <span class="season">제철</span>
+                            <span>국산</span>
+                        </div>
+                        <img src="So/pea.png" alt="복숭아" />
+                        <div class="card-txt">
+                            <h3>복숭아</h3>
+                            <p>
+                                <strong>15,000원</strong>
+                                / 1kg
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>복숭아</h3>
+                            <div class="badges">
+                                <span class="season">제철</span>
+                                <span>국산</span>
+                            </div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>13 Brix</dd>
+                            <dd class="brix" style="--w: 65%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>39 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">비타민 A · C · 식이섬유</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card season kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges">
+                            <span class="season">제철</span>
+                            <span>국산</span>
+                        </div>
+                        <img src="So/sh.png" alt="샤인머스캣" />
+                        <div class="card-txt">
+                            <h3>샤인머스캣</h3>
+                            <p>
+                                <strong>22,000원</strong>
+                                / 1kg
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>샤인머스캣</h3>
+                            <div class="badges">
+                                <span class="season">제철</span>
+                                <span>국산</span>
+                            </div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>18 Brix</dd>
+                            <dd class="brix" style="--w: 90%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>69 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">비타민 B6 · C · 칼륨</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card season kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges">
+                            <span class="season">제철</span>
+                            <span>국산</span>
+                        </div>
+                        <img src="So/oren.png" alt="감귤" />
+                        <div class="card-txt">
+                            <h3>감귤</h3>
+                            <p>
+                                <strong>9,000원</strong>
+                                / 1kg
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>감귤</h3>
+                            <div class="badges">
+                                <span class="season">제철</span>
+                                <span>국산</span>
+                            </div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>11 Brix</dd>
+                            <dd class="brix" style="--w: 55%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>47 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">비타민 C · 구연산 · 베타카로틴</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges"><span>국산</span></div>
+                        <img src="So/app.png" alt="사과" />
+                        <div class="card-txt">
+                            <h3>사과</h3>
+                            <p>
+                                <strong>14,000원</strong>
+                                / 1.5kg
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>사과</h3>
+                            <div class="badges"><span>국산</span></div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>14 Brix</dd>
+                            <dd class="brix" style="--w: 70%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>52 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">비타민 C · 펙틴 · 칼륨</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card season kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges">
+                            <span class="season">제철</span>
+                            <span>국산</span>
+                        </div>
+                        <img src="So/bae.png" alt="신고배" />
+                        <div class="card-txt">
+                            <h3>신고배</h3>
+                            <p>
+                                <strong>18,000원</strong>
+                                / 2kg
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>신고배</h3>
+                            <div class="badges">
+                                <span class="season">제철</span>
+                                <span>국산</span>
+                            </div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>13 Brix</dd>
+                            <dd class="brix" style="--w: 65%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>51 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">루테올린 · 칼륨 · 식이섬유</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card season kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges">
+                            <span class="season">제철</span>
+                            <span>국산</span>
+                        </div>
+                        <img src="So/cham.png" alt="성주 참외" />
+                        <div class="card-txt">
+                            <h3>성주 참외</h3>
+                            <p>
+                                <strong>13,500원</strong>
+                                / 1.5kg
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>성주 참외</h3>
+                            <div class="badges">
+                                <span class="season">제철</span>
+                                <span>국산</span>
+                            </div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>14 Brix</dd>
+                            <dd class="brix" style="--w: 70%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>31 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">엽산 · 비타민 C · 칼륨</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card season kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges">
+                            <span class="season">제철</span>
+                            <span>국산</span>
+                        </div>
+                        <img src="So/gam.png" alt="단감" />
+                        <div class="card-txt">
+                            <h3>단감</h3>
+                            <p>
+                                <strong>11,000원</strong>
+                                / 1.5kg
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>단감</h3>
+                            <div class="badges">
+                                <span class="season">제철</span>
+                                <span>국산</span>
+                            </div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>15 Brix</dd>
+                            <dd class="brix" style="--w: 75%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>51 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">비타민 A · C · 베타카로틴</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card season kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges">
+                            <span class="season">제철</span>
+                            <span>국산</span>
+                        </div>
+                        <img src="So/gold.png" alt="제주 금귤" />
+                        <div class="card-txt">
+                            <h3>제주 금귤</h3>
+                            <p>
+                                <strong>12,500원</strong>
+                                / 500g
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>제주 금귤</h3>
+                            <div class="badges">
+                                <span class="season">제철</span>
+                                <span>국산</span>
+                            </div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>16 Brix</dd>
+                            <dd class="brix" style="--w: 80%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>71 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">비타민 C · 칼슘 · 헤스페리딘</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card season kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges">
+                            <span class="season">제철</span>
+                            <span>국산</span>
+                        </div>
+                        <img src="So/gr.png" alt="거봉 포도" />
+                        <div class="card-txt">
+                            <h3>거봉 포도</h3>
+                            <p>
+                                <strong>17,000원</strong>
+                                / 1kg
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>거봉 포도</h3>
+                            <div class="badges">
+                                <span class="season">제철</span>
+                                <span>국산</span>
+                            </div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>17 Brix</dd>
+                            <dd class="brix" style="--w: 85%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>60 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">안토시아닌 · 비타민 C · K</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card season kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges">
+                            <span class="season">제철</span>
+                            <span>국산</span>
+                        </div>
+                        <img src="So/mu.png" alt="무화과" />
+                        <div class="card-txt">
+                            <h3>무화과</h3>
+                            <p>
+                                <strong>16,000원</strong>
+                                / 800g
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>무화과</h3>
+                            <div class="badges">
+                                <span class="season">제철</span>
+                                <span>국산</span>
+                            </div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>14 Brix</dd>
+                            <dd class="brix" style="--w: 70%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>43 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">피신 · 식이섬유 · 칼륨</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges"><span>국산</span></div>
+                        <img src="So/blue.png" alt="생블루베리" />
+                        <div class="card-txt">
+                            <h3>생블루베리</h3>
+                            <p>
+                                <strong>13,000원</strong>
+                                / 300g
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>생블루베리</h3>
+                            <div class="badges"><span>국산</span></div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>12 Brix</dd>
+                            <dd class="brix" style="--w: 60%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>57 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">안토시아닌 · 비타민 C · E</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card kr" tabindex="0">
+                    <div class="face front">
+                        <div class="badges"><span>국산</span></div>
+                        <img src="So/kiwi.png" alt="그린 키위" />
+                        <div class="card-txt">
+                            <h3>그린 키위</h3>
+                            <p>
+                                <strong>11,500원</strong>
+                                / 1kg
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>그린 키위</h3>
+                            <div class="badges"><span>국산</span></div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>14 Brix</dd>
+                            <dd class="brix" style="--w: 70%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>54 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">비타민 C · 액티니딘 · 엽산</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card imp" tabindex="0">
+                    <div class="face front">
+                        <div class="badges"><span class="imp">수입</span></div>
+                        <img src="So/ch.png" alt="생체리" />
+                        <div class="card-txt">
+                            <h3>생체리</h3>
+                            <p>
+                                <strong>18,500원</strong>
+                                / 500g
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>생체리</h3>
+                            <div class="badges"><span class="imp">수입</span></div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>17 Brix</dd>
+                            <dd class="brix" style="--w: 85%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>63 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">멜라토닌 · 안토시아닌 · 철분</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card imp" tabindex="0">
+                    <div class="face front">
+                        <div class="badges"><span class="imp">수입</span></div>
+                        <img src="So/mango.png" alt="골드망고" />
+                        <div class="card-txt">
+                            <h3>골드망고</h3>
+                            <p>
+                                <strong>24,000원</strong>
+                                / 1kg
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>골드망고</h3>
+                            <div class="badges"><span class="imp">수입</span></div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>16 Brix</dd>
+                            <dd class="brix" style="--w: 80%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>60 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">비타민 A · C · 엽산</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+
+                <article class="card imp" tabindex="0">
+                    <div class="face front">
+                        <div class="badges"><span class="imp">수입</span></div>
+                        <img src="So/banana.png" alt="스위트 바나나" />
+                        <div class="card-txt">
+                            <h3>스위트 바나나</h3>
+                            <p>
+                                <strong>6,500원</strong>
+                                / 1송이
+                            </p>
+                        </div>
+                    </div>
+                    <div class="face back">
+                        <div class="card-title">
+                            <h3>스위트 바나나</h3>
+                            <div class="badges"><span class="imp">수입</span></div>
+                        </div>
+                        <dl>
+                            <dt>평균 당도</dt>
+                            <dd>19 Brix</dd>
+                            <dd class="brix" style="--w: 95%"></dd>
+                            <dt>100g당 칼로리</dt>
+                            <dd>89 kcal</dd>
+                            <dt>주요 영양소</dt>
+                            <dd class="full">비타민 B6 · 칼륨 · 마그네슘</dd>
+                        </dl>
+                        <a href="#cart-modal" class="btn">장바구니 담기</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 장바구니 모달 -->
+        <div id="cart-modal" class="cart-modal-wrap">
+            <a href="#close" class="cart-modal-backdrop"></a>
+
+            <div class="cart-modal-box">
+                <a href="#close" class="cart-modal-close">✕</a>
+                <input type="radio" name="pay-method" id="pay-card" checked hidden />
+                <input type="radio" name="pay-method" id="pay-bank" hidden />
+                <input type="radio" name="pay-method" id="pay-easy" hidden />
+
+                <div class="cart-modal-header">
+                    <h2>장바구니</h2>
+                    <span>담은 상품 3개</span>
+                </div>
+
+                <div class="cart-modal-body">
+                    <div>
+                        <ul class="cart-item-list">
+                            <li>
+                                <div class="cart-item-info">
+                                    <img src="So/stra.png" alt="딸기" />
+                                    <div>
+                                        <strong>딸기</strong>
+                                        <span>500g</span>
+                                    </div>
+                                </div>
+                                <div class="cart-item-ctrl">
+                                    <span class="qty">수량 1</span>
+                                    <strong class="item-price">12,000원</strong>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="cart-item-info">
+                                    <img src="So/pea.png" alt="복숭아" />
+                                    <div>
+                                        <strong>복숭아</strong>
+                                        <span>1kg</span>
+                                    </div>
+                                </div>
+                                <div class="cart-item-ctrl">
+                                    <span class="qty">수량 2</span>
+                                    <strong class="item-price">30,000원</strong>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="cart-item-info">
+                                    <img src="So/milk.png" alt="나만의 음료" />
+                                    <div>
+                                        <strong>나만의 음료</strong>
+                                        <span>우유 · 딸기 · 귤 · 사과 · 알룰로스 50% · 355ml</span>
+                                    </div>
+                                </div>
+                                <div class="cart-item-ctrl">
+                                    <span class="qty">수량 1</span>
+                                    <strong class="item-price">7,500원</strong>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="cart-right">
+                        <div>
+                            <h3>배송 정보</h3>
+                            <div class="delivery-inputs">
+                                <input type="text" placeholder="받는 분" />
+                                <input type="tel" placeholder="연락처" />
+                                <input type="text" class="full" placeholder="주소" />
+                                <input type="text" class="full" placeholder="배송 메모" />
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3>결제 수단</h3>
+                            <div class="pay-methods">
+                                <label for="pay-card">카드</label>
+                                <label for="pay-bank">계좌이체</label>
+                                <label for="pay-easy">간편결제</label>
+                            </div>
+                        </div>
+
+                        <div class="order-summary-box">
+                            <h3>주문 요약</h3>
+                            <div class="summary-row">
+                                <span>상품 금액</span>
+                                <strong>49,500원</strong>
+                            </div>
+                            <div class="summary-row">
+                                <span>배송비</span>
+                                <strong>0원</strong>
+                            </div>
+                            <div class="summary-total">
+                                <span>총 결제 금액</span>
+                                <strong>49,500원</strong>
+                            </div>
+                            <label class="agree-check">
+                                <input type="checkbox" checked />
+                                이용약관에 동의합니다
+                            </label>
+                            <a href="#close" class="btn">49,500원 결제하기</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 푸터 -->
+        <footer class="site-footer">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="footer-logo">Fruiti</a>
+                    <p>국산·수입 과일 판매 및 정기배송</p>
+                    <a href="tel:1588-0000" class="footer-cs-tel">1588-0000</a>
+                    <p>
+                        09:00 ~ 18:00 (점심 12:00 ~ 13:00)
+                        <br />
+                        연중무휴
+                    </p>
+                </div>
+                <div>
+                    <h3>쇼핑</h3>
+                    <ul>
+                        <li><a href="index2.html">과일 찾기</a></li>
+                        <li><a href="index3.html">음료 만들기</a></li>
+                        <li><a href="index.html#delivery">정기배송</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>안내</h3>
+                    <ul>
+                        <li><a href="index.html#delivery">배송 안내</a></li>
+                        <li><a href="#cart-modal">장바구니</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>소식 받기</h3>
+                    <div class="footer-sns">
+                        <a href="#">인스타그램</a>
+                        <a href="#">카카오톡 채널</a>
+                        <a href="#">블로그</a>
+                    </div>
+                    <p>제철 과일과 할인 소식을 알려드려요.</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-biz">
+                    <p>
+                        <strong>Fruiti</strong>
+                        | 대표 손윤하 | 사업자등록번호 000-00-00000 | 통신판매업신고 제0000-서울00-0000호
+                    </p>
+                    <p>경기도 의왕시 계원대학로 66 (디자인관, 5층) | 이메일 Kaywon@example.com | 고객센터 1588-0000</p>
+                </div>
+                <ul class="footer-policy">
+                    <li><a href="#">이용약관</a></li>
+                    <li><a href="#">개인정보처리방침</a></li>
+                    <li><a href="#">정기배송 이용안내</a></li>
+                    <li><a href="#">교환·환불 안내</a></li>
+                </ul>
+                <p>© 2026 Fruiti. All rights reserved.</p>
+            </div>
+        </footer>
+    </body>
+</html>

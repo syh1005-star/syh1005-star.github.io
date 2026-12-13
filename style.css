@@ -47,12 +47,6 @@ h3 {
     font-size: 16px;
 }
 
-
-
-
-
-
-
 /* 헤더 */
 header {
     position: sticky;
@@ -146,15 +140,6 @@ header {
     color: var(--main);
 }
 
-
-
-
-
-
-
-
-
-
 /* 공통 */
 section,
 .footer-top,
@@ -212,18 +197,6 @@ section > h2 {
     border-radius: 50%;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
 /* 메인: 탭 버튼, 버튼 */
 .guide-tabs .filter-btns,
 .cal .filter-btns {
@@ -270,16 +243,6 @@ section > h2 {
 .sub-right .btn:hover {
     translate: 0 -2px;
 }
-
-
-
-
-
-
-
-
-
-
 
 /* 배너 */
 .slide-box {
@@ -348,24 +311,6 @@ section > h2 {
     }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* 브랜드 스토리 */
 .story-line {
     height: 2px;
@@ -398,17 +343,6 @@ section > h2 {
     font-weight: 700;
     color: var(--main);
 }
-
-
-
-
-
-
-
-
-
-
-
 
 /* 당도 검수 */
 @property --brix {
@@ -516,20 +450,6 @@ section > h2 {
     font-weight: 700;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* 수확부터 배송까지, 배송 단계 */
 .harvest-flow ol,
 .delivery-steps {
@@ -570,19 +490,6 @@ section > h2 {
     font-weight: 700;
     transition: color 0.35s;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* 먹는 방법 */
 .tab-panel {
@@ -628,18 +535,6 @@ section > h2 {
     padding-left: 20px;
     list-style: decimal;
 }
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* 제철 캘린더 */
 #f-ss:checked ~ .cal-box .fw,
@@ -730,18 +625,6 @@ section > h2 {
     border-radius: 4px;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
 /* 배송 안내, 정기배송 모달 */
 .delivery-meta {
     margin-bottom: 32px;
@@ -827,7 +710,7 @@ section > h2 {
     border-color: var(--main);
 }
 
-.sub-card p,
+.sub-card .desc,
 .sub-card del,
 .sub-note {
     font-size: 12px;
@@ -933,19 +816,6 @@ section > h2 {
     border-color: var(--text);
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* 자주 묻는 질문 */
 .faq-item {
     border-bottom: 1px solid var(--line);
@@ -987,17 +857,7 @@ section > h2 {
     display: block;
 }
 
-
-
-
-
-
-
-
-
-
-
-/* 호버 효과 */
+/* 마우스를 올리면 나타나는 효과 (터치 기기는 완성 상태로 표시) */
 @media (hover: hover) {
     .brand-story:not(:hover) .story-line {
         transform: scaleX(0);
@@ -1117,22 +977,6 @@ section > h2 {
 #cat-imp:checked ~ .fruit-grid .card:not(.imp) {
     display: none;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* 과일 카드 */
 .fruit-grid {
@@ -1273,21 +1117,6 @@ section > h2 {
     margin-top: auto;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* 애니메이션 */
 .card {
     transition: translate 0.35s cubic-bezier(0.22, 1, 0.36, 1);
@@ -1318,20 +1147,7 @@ section > h2 {
     background: #fff;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* 카드 뒷면*/
+/* 카드 뒷면: 순서대로 등장 */
 .back dl > *,
 .back .btn {
     --d: 0.18s;
@@ -1362,11 +1178,6 @@ section > h2 {
     translate: 0;
 }
 
-
-
-
-
-
 /* 당도 게이지 */
 .back dl > .brix {
     background-size: 0 100%;
@@ -1380,21 +1191,6 @@ section > h2 {
 .card:focus-within .back dl > .brix {
     background-size: var(--w) 100%;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* 버튼, 필터 */
 .back .btn:hover {
@@ -1415,20 +1211,7 @@ section > h2 {
     scale: 1.06;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* 모달 열기 */
+/* 필터 전환, 모달 열기 */
 #cat-all:checked ~ .fruit-grid .card,
 #cat-season:checked ~ .fruit-grid .season,
 #cat-kr:checked ~ .fruit-grid .kr,
@@ -1443,31 +1226,12 @@ section > h2 {
     }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* 음료 만들기 */
+.pick-card .desc {
+    display: block;
+    font-weight: 400;
+}
+
 .drink-maker {
     margin-top: 32px;
     margin-bottom: 96px;
@@ -1490,7 +1254,7 @@ section > h2 {
 }
 
 .step-title small,
-.pick-card p {
+.pick-card .desc {
     font-size: 12px;
     color: var(--sub);
 }
@@ -1568,21 +1332,6 @@ section > h2 {
     opacity: 1;
     pointer-events: auto;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* 미리보기 */
 .maker-right {
@@ -1765,22 +1514,6 @@ section > h2 {
 #t-pearl:checked ~ .maker-layout .bit-pearl {
     display: block;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* 선택 개수, 중량, 가격 */
 .drink-maker {
@@ -2035,23 +1768,6 @@ section > h2 {
     font-size: 12px;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* 애니메이션 */
 .pick-card {
     transition:
@@ -2181,22 +1897,6 @@ section > h2 {
         transform: translateX(5px);
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* 장바구니 모달 */
 .cart-modal-wrap {
@@ -2421,20 +2121,6 @@ label.cart-modal-close {
     }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* 푸터 */
 .site-footer {
     padding: 48px 0;
@@ -2513,22 +2199,8 @@ label.cart-modal-close {
     text-decoration: underline;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* 반응형 */
+
 @media (max-width: 1024px) {
     .brix-check {
         gap: 32px;

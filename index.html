@@ -4,7 +4,10 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Fruiti</title>
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"/>
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+        />
         <link rel="stylesheet" href="style.css" />
     </head>
 
@@ -470,7 +473,7 @@
         <div class="sub-modal-wrap">
             <label for="sub-modal-toggle" class="sub-modal-backdrop"></label>
             <div class="sub-modal-box">
-                <label for="sub-modal-toggle" class="cart-modal-close" aria-label="닫기">✕</label>
+                <label for="sub-modal-toggle" class="cart-modal-close" title="닫기">✕</label>
                 <input type="radio" name="sub-cycle" id="sc-week" hidden />
                 <input type="radio" name="sub-cycle" id="sc-2week" checked hidden />
                 <input type="radio" name="sub-cycle" id="sc-month" hidden />
@@ -508,17 +511,17 @@
                             <div class="sub-grid">
                                 <label for="sc-week" class="sub-card">
                                     <strong>매주</strong>
-                                    <p>한 주도 빠짐없이</p>
+                                    <span class="desc">한 주도 빠짐없이</span>
                                     <em>15% 할인</em>
                                 </label>
                                 <label for="sc-2week" class="sub-card">
                                     <strong>2주마다</strong>
-                                    <p>중간 주기</p>
+                                    <span class="desc">중간 주기</span>
                                     <em>10% 할인</em>
                                 </label>
                                 <label for="sc-month" class="sub-card">
                                     <strong>매월</strong>
-                                    <p>부담 없이</p>
+                                    <span class="desc">부담 없이</span>
                                     <em>5% 할인</em>
                                 </label>
                             </div>
@@ -535,7 +538,7 @@
                                         <i></i>
                                     </span>
                                     <strong>S</strong>
-                                    <p>2~3종 · 약 2kg · 1~2인</p>
+                                    <span class="desc">2~3종 · 약 2kg · 1~2인</span>
                                     <del>정가 19,000원</del>
                                     <b class="box-price">
                                         <span class="bp-w">16,150원 / 회</span>
@@ -550,7 +553,7 @@
                                         <i></i>
                                     </span>
                                     <strong>M</strong>
-                                    <p>3~4종 · 약 4kg · 2~3인</p>
+                                    <span class="desc">3~4종 · 약 4kg · 2~3인</span>
                                     <del>정가 32,000원</del>
                                     <b class="box-price">
                                         <span class="bp-w">27,200원 / 회</span>
@@ -566,7 +569,7 @@
                                         <i></i>
                                     </span>
                                     <strong>L</strong>
-                                    <p>4~5종 · 약 6kg · 4인 이상</p>
+                                    <span class="desc">4~5종 · 약 6kg · 4인 이상</span>
                                     <del>정가 45,000원</del>
                                     <b class="box-price">
                                         <span class="bp-w">38,250원 / 회</span>
@@ -584,15 +587,15 @@
                             <div class="sub-grid">
                                 <label for="st-season" class="sub-card">
                                     <strong>제철 모음</strong>
-                                    <p>지금 가장 맛있는 과일</p>
+                                    <span class="desc">지금 가장 맛있는 과일</span>
                                 </label>
                                 <label for="st-sweet" class="sub-card">
                                     <strong>달콤 위주</strong>
-                                    <p>당도 높은 과일</p>
+                                    <span class="desc">당도 높은 과일</span>
                                 </label>
                                 <label for="st-sour" class="sub-card">
                                     <strong>상큼 위주</strong>
-                                    <p>새콤한 과일</p>
+                                    <span class="desc">새콤한 과일</span>
                                 </label>
                             </div>
                         </div>
@@ -696,6 +699,7 @@
                     <h3>쇼핑</h3>
                     <ul>
                         <li><a href="index2.html">과일 찾기</a></li>
+                        <li><a href="index.html#calendar">제철 캘린더</a></li>
                         <li><a href="index3.html">음료 만들기</a></li>
                         <li><a href="index.html#delivery">정기배송</a></li>
                     </ul>

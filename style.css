@@ -345,12 +345,6 @@ section > h2 {
 }
 
 /* 당도 검수 */
-@property --brix {
-    syntax: "<integer>";
-    initial-value: 0;
-    inherits: false;
-}
-
 .brix-check {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -410,20 +404,28 @@ section > h2 {
 }
 
 .count-num {
-    --brix: 11;
-    counter-reset: num var(--brix);
-    transition: --brix 1s cubic-bezier(0.16, 1, 0.3, 1);
+    display: inline-block;
+    height: 1.5em;
+    overflow: hidden;
+    vertical-align: bottom;
+    text-align: right;
 }
 
 .count-num::after {
-    content: counter(num);
+    display: block;
+    content: "0\A 1\A 2\A 3\A 4\A 5\A 6\A 7\A 8\A 9\A 10\A 11\A 12\A 13";
+    white-space: pre;
+    translate: 0 -16.5em;
+    transition: translate 1s steps(11);
 }
 
 .count-num.fruiti {
-    --brix: 13;
     color: var(--main);
-    transition-duration: 1.2s;
-    transition-delay: 0.15s;
+}
+
+.count-num.fruiti::after {
+    translate: 0 -19.5em;
+    transition: translate 1.2s steps(13) 0.15s;
 }
 
 .brix-specs {
@@ -880,8 +882,8 @@ section > h2 {
         transition-delay: 0.45s;
     }
 
-    .brix-check:not(:hover) .count-num {
-        --brix: 0;
+    .brix-check:not(:hover) .count-num::after {
+        translate: 0 0;
     }
 
     .brix-check:not(:hover) .bar-fill {
